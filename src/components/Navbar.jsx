@@ -1,10 +1,10 @@
 import React from "react";
 import Wrapper from "./Wrapper";
 
-const Navbar = () => {
+const Navbar = ({className}) => {
   return (
     <>
-    <div className="bg-base-200">
+    <div className={`bg-base-200 ${className}`}>
       <Wrapper>
         <div className="navbar  shadow-sm">
           <div className="flex-1">
