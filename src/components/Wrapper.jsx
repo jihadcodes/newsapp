@@ -1,9 +1,9 @@
 import React from 'react'
 
-const Wrapper = () => {
+const Wrapper = ({children}) => {
   return (
-    <div>
-      
+    <div className='max-w-300 m-auto'>
+      {children}
     </div>
   )
 }

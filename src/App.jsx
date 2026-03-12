@@ -1,14 +1,15 @@
 
 import './App.css'
+import Category from './components/Category'
+import Navbar from './components/Navbar'
 
 function App() {
 
 
   return (
     <>
-     <div>
-      <h2>Welcome to the News App</h2>
-     </div>
+     <Navbar/>
+     <Category></Category>
     </>
   )
 }
